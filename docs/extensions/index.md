@@ -37,7 +37,8 @@ Usage in Djot:
 This is a note.
 :::
 
-::: warning Custom Title
+{title="Custom Title"}
+::: warning
 This is a warning with a custom title.
 :::
 ```
@@ -258,17 +259,19 @@ extensions:
 
 Usage in Djot:
 ```
-::: tabs
+:::: tabs
 
-::: tab First
+{label="First"}
+::: tab
 Content for the first tab.
 :::
 
-::: tab Second
+{label="Second"}
+::: tab
 Content for the second tab.
 :::
 
-:::
+::::
 ```
 
 ### wikilinks
